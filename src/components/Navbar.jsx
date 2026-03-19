@@ -2,7 +2,11 @@ import { Link } from "react-router-dom";
 
 const Navbar = () => {
     const user = JSON.parse(localStorage.getItem("user"))
-
+    
+    
+    const handleLogout = ()=>{
+        navigator ('login')
+    }
     return (
         <nav className="navbar navbar-expand-lg">
             <Link className="navbar-brand" to='/'>SokoGarden</Link>
